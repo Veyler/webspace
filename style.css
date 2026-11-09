@@ -1,3 +1,10 @@
+/* Backround idea : 
+https://decomail.space/bg/black/121.gif
+https://decomail.space/bg/black/194.png
+https://decomail.space/bg/blue/269.gif
+https://decomail.space/bg/blue/334.gif
+*/
+
 :root {
     --site-bg: url('');
     --main-bg: url('images/nothing.png');
@@ -32,8 +39,8 @@ body {
     background-color: var(--bg-color);
     background-image: var(--site-bg);
     background-repeat: no-repeat;
-
-    cursor: url("images/pfp.jpg"), auto;
+    background-size: contain;
+    
 }
 
 p {line-height: 1.5em;}
@@ -101,6 +108,8 @@ a:hover, a:focus {
 }
 
 ul { list-style-type:  "✦"; }
+
+strong { color: rgb(117, 21, 118)}
 
 .sidebar {
     background-image: var(--main-bg);
