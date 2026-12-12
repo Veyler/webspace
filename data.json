@@ -2,6 +2,14 @@
     "updates": [
         {
             "date": "2026-12-12",
+            "message": "Added some blinkie."
+        },
+        {
+            "date": "2026-12-12",
+            "message": "Added an icon to the website."
+        },
+        {
+            "date": "2026-12-12",
             "message": "Added a new updates section, a new backround and a custom cursor (see credits)."
         }
     ]

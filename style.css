@@ -237,6 +237,27 @@ footer {
     font-size: smaller;
 }
 
+.update-date {
+    color: var(--strong-color);
+}
+
+#blinkies {
+    border: 1px solid var(--favorite-color);
+    margin-top: 5px;
+}
+
+@font-face {
+  src: url(https://decomail.space/fonts/Akira%20Expanded.otf);
+  font-family: Akira Expanded;
+}
+
+#commie {
+    font-family: Akira;
+    text-align: center;
+    color: red;
+    font-size: large;
+}
+
 /* these are the mobile styles */
 @media only screen and (max-width: 800px) {
     #content {
