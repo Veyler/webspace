@@ -1,20 +1,17 @@
-/* Backround idea : 
-https://decomail.space/bg/black/121.gif
-https://decomail.space/bg/black/194.png
-https://decomail.space/bg/blue/269.gif
-https://decomail.space/bg/blue/334.gif
-*/
 
 :root {
-    --site-bg: url('');
+    --site-bg: url('images/backround.jpg');
     --main-bg: url('images/nothing.png');
     --gradient-bg: linear-gradient(0deg, #0000 0%, #1c246288 33%, #18084388 90%);
     --accent-color: rgb(251, 249, 251);
     --link-color: rgb(77, 28, 175);
-    --bg-color: black;
+    --bg-color: rgb(0, 1, 17);
     --text-color: rgb(251, 251, 251);
-    --text-color2: white;
     --favorite-color: rgb(251, 251, 251);
+    --strong-color: rgb(117, 21, 118);
+
+    --default-cursor: url('images/cursor/default.png');
+    --pointer-cursor: url('images/cursor/pointer.png')
 }
 
 * {
@@ -24,6 +21,8 @@ https://decomail.space/bg/blue/334.gif
 /* Custom scrollbar */
     scrollbar-color: var(--favorite-color) var(--bg-color);
     scrollbar-width: thin;
+/* Custom cursor */
+    cursor: var(--default-cursor), auto;
 }
 /* select text on the page */
 ::selection {
@@ -33,13 +32,22 @@ https://decomail.space/bg/blue/334.gif
 
 html {scroll-behavior: smooth;}
 
+/* custom cursor on links and buttons */
+a, button {
+    cursor: var(--pointer-cursor), auto;
+}
 
 body {
     margin: 0;
     background-color: var(--bg-color);
-    background-image: var(--site-bg);
-    background-repeat: no-repeat;
-    background-size: contain;
+    background-image:
+        linear-gradient(
+            rgba(0,0,20,0.85),
+            rgba(0,0,20,0.85)
+        ),
+        var(--site-bg);
+    background-repeat: repeat;
+    background-size: auto;
     
 }
 
@@ -67,7 +75,7 @@ header > h1 {
     max-width: 960px;
     padding-left: 1em;
     text-align: center;
-    color: var(--text-color2);
+    color: var(--text-color);
 }
 
 nav {
@@ -109,7 +117,7 @@ a:hover, a:focus {
 
 ul { list-style-type:  "✦"; }
 
-strong { color: rgb(117, 21, 118)}
+strong { color: var(--strong-color)}
 
 .sidebar {
     background-image: var(--main-bg);
@@ -159,7 +167,7 @@ strong { color: rgb(117, 21, 118)}
 }
 #bio p {
     margin: 1em;
-    color: var(--text-color2);
+    color: var(--text-color);
 }
 
 #content {
@@ -203,6 +211,30 @@ footer {
     text-align: center;
     font-size: small;
     padding: 1em;
+}
+
+.update-container {
+    border: 1px solid var(--favorite-color);
+    height: 150px;
+    overflow-y: scroll;
+}
+
+.update-entry {
+    border: 1px solid darkslateblue;
+    background: rgba(0, 0, 15, 0.45);
+
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 2px;
+
+}
+
+.update-message {
+    font-size: smaller;
 }
 
 /* these are the mobile styles */
